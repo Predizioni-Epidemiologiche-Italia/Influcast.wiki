@@ -1,3 +1,6 @@
+[![it](https://img.shields.io/badge/lang-it-yellow.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Formato-richiesto-per-l'invio-dei-dati-delle-previsioni)
+
+
 For each weekly forecast and for each participating model, a file must be sent to the repository (via a _pull request_ operation). As previously anticipated, the forecast files will have a path within the repository in the form:
 
 `previsioni/Team_X-Model_Y/2024_05.csv`
