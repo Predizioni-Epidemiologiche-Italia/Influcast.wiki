@@ -1,10 +1,10 @@
-Welcome to the Influcast wiki!
+Benvenuto nella wiki di Influcast!
 
-For forecast visualisations and reports, go to the [project website](https://influcast.org/en/)
+Per visualizzare previsioni e rapporti, visitate il [sito web del progetto](https://influcast.org/it/).
 
-This Wiki contains technical details required for submitting forecasts to the Influcast
+Questa wiki contiene dettagli tecnici necessari per inviare previsioni a Influcast.
 
-### Wiki Contents
+Contenuti della Wiki
 
 * [How to Join the EU Flu Forecasting Hub](How-to-join)
 * [Preparing to Submit](Preparing-to-submit)
