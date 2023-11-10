@@ -1,7 +1,6 @@
 <div align="left">
 
 #### [[Home]]
-
 </div>
 * [Come posso partecipare ad Influcast?](Come-posso-partecipare-ad-Influcast%3F)
 * [Cosa si intende con previsione?](Cosa-si-intende-con-previsione%3F)
@@ -13,7 +12,6 @@
 <div align="left">
 
 #### [[Home.en]]
-
 </div>
 * [How to join Influcast](How-to-join-Influcast)
 * [What is a Prediction?](What-is-a-Prediction%3F)
