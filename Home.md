@@ -6,12 +6,7 @@ Questa wiki contiene dettagli tecnici necessari per inviare previsioni a Influca
 
 Contenuti della Wiki
 
-* [How to Join the EU Flu Forecasting Hub](How-to-join)
-* [Preparing to Submit](Preparing-to-submit)
-  * [Metadata](Metadata)
-* Forecasting
-  * [Targets and Horizons](Targets-and-horizons)
-  * [Submission Format](Submission-format)
-* Submitting
-  * [Submitting using GitHub Website](Submission-via-website)
-  * [Submitting using GitHub Command Line](Submission-via-command-line)
+* [Cosa-si-intende-con-previsione?](Cosa-si-intende-con-previsione)
+* [Dati di sorveglianza (InfluNet)](Dati-di-sorveglianza-(InfluNet))
+* [Struttura del repository](Struttura-del-repository)
+* [Formato richiesto per l'invio dei dati delle previsioni](Formato-richiesto-per-l'invio-dei-dati-delle-previsioni)
