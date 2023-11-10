@@ -1,5 +1,4 @@
 <div align="left">
-
 #### [[Home]]
 </div>
 * [Come posso partecipare ad Influcast?](Come-posso-partecipare-ad-Influcast%3F)
@@ -10,7 +9,6 @@
 
 
 <div align="left">
-
 #### [[Home.en]]
 </div>
 * [How to join Influcast](How-to-join-Influcast)
