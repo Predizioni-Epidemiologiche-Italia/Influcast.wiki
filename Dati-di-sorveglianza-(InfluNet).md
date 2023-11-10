@@ -1,3 +1,5 @@
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Surveillance-data-(InfluNet))
+
 I dati della sorveglianza verranno aggiornati nel repository ogni venerdì, in seguito alla pubblicazione del Rapporto InfluNet da parte dell'Istituto Superiore di Sanità. Il dati forniti in una specifica settimana sono riferiti ai valori riportati nella settimana precedente.
 All'interno della cartella `sorveglianza/` che si trova al primo livello del repository sarà presente una cartella per la stagione in corso (esempio: `sorveglianza/2023-2024/`), all'interno della quale verranno verranno caricati ogni settimana i seguenti file:
 
