@@ -1,3 +1,5 @@
+[![it](https://img.shields.io/badge/lang-it-yellow.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Come-posso-partecipare-ad-Influcast%3F)
+
 Any group, individual, or institution that wishes to participate in Influcast and provide weekly predictions on the trend of the flu season must:
 
 1. Provide the following information for each model they intend to participate with:
