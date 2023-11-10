@@ -1,0 +1,38 @@
+Surveillance data will be updated in the repository every Friday, following the publication of the InfluNet Report by the Higher Institute of Health. The data provided in a specific week are related to the values reported in the previous week.
+Inside the `sorveglianza/` folder that is located at the first level of the repository, there will be a folder for the current season (example: `sorveglianza/2023-2024/`), inside which the following files will be uploaded every week:
+
+- `italia-YYYY_WW.csv`
+- `abruzzo-YYYY_WW.csv`
+- `basilicata-YYYY_WW.csv`
+- `calabria-YYYY_WW.csv`
+- `campania-YYYY_WW.csv`
+- `emilia_romagna-YYYY_WW.csv`
+- `friuli_venezia_giulia-YYYY_WW.csv`
+- `lazio-YYYY_WW.csv`
+- `liguria-YYYY_WW.csv`
+- `lombardia-YYYY_WW.csv`
+- `marche-YYYY_WW.csv`
+- `molise-YYYY_WW.csv`
+- `pa_bolzano-YYYY_WW.csv`
+- `pa_trento-YYYY_WW.csv`
+- `piemonte-YYYY_WW.csv`
+- `puglia-YYYY_WW.csv`
+- `sardegna-YYYY_WW.csv`
+- `sicilia-YYYY_WW.csv`
+- `toscana-YYYY_WW.csv`
+- `umbria-YYYY_WW.csv`
+- `valle_d_aosta-YYYY_WW.csv`
+- `veneto-YYYY_WW.csv`
+
+Where `YYYY` represents the year and `WW` the week indicated with two digits (i.e., prefixing 0 for the first 9 weeks).
+
+Each file will contain the incidence values reported by the Integrated Influenza Surveillance System from the start of the flu season up to the corresponding week (the week before the current one).
+The files will be in CSV (comma-separated values) format and will contain the following columns:
+
+- anno
+- settimana
+- incidenza
+- numero_casi
+- numero_assistiti
+
+The first two columns indicate the year and the week to which the surveillance data refers; the third is a decimal number that indicates the incidence detected per 1000 patients; the fourth and fifth represent the number of detected cases and the number of patients referred to, respectively.
