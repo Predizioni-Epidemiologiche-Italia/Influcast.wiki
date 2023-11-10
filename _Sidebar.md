@@ -4,9 +4,8 @@
 
 </div>
 * [Come posso partecipare ad Influcast?](Come-posso-partecipare-ad-Influcast%3F)
-* [Struttura del repository](Struttura-del-repository)
-* [Dati di sorveglianza (InfluNet)](Dati-di-sorveglianza-(InfluNet))
-* [Formato richiesto per l'invio dei dati delle previsioni](Formato-richiesto-per-l'invio-dei-dati-delle-previsioni)
+* [Cosa si intende con previsione?](Cosa-si-intende-con-previsione%3F)
+
 
 
 
