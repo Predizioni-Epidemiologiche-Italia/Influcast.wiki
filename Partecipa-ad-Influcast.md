@@ -10,7 +10,7 @@ Ogni gruppo, persona o istituzione che desidera partecipare a Influcast e fornir
 > * __Nome del modello__: la denominazione estesa del modello. Questo nome verrà mostrato sulla piattaforma.
 > * __Descrizione del modello (in italiano)__: una descrizione del modello che riassuma la metodologia utilizzata; può includere dei link a pagine Web.
 > * __Descrizione del modello (in inglese)__: una descrizione del modello che riassuma la metodologia utilizzata; può includere dei link a pagine Web.
-***
+
 
 
 
