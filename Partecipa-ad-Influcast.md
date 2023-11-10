@@ -1,0 +1,1 @@
+Per partecipare al progetto è necessario seguire le indicazioni riportate nel file: [Adesione.md](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/blob/main/Adesione.md) 
