@@ -1,3 +1,6 @@
+[![en](https://img.shields.io/badge/lang-it-yellow.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Home)
+
+
 Welcome to the Influcast Wiki!
 
 For forecast visualisations and reports, go to the [project website](https://influcast.org/en/)
