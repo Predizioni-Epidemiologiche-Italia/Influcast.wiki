@@ -4,7 +4,7 @@ Per visualizzare previsioni e rapporti, visitate il [sito web del progetto](http
 
 Questa wiki contiene dettagli tecnici necessari per inviare previsioni a Influcast.
 
-Contenuti della Wiki
+## Contenuti della Wiki
 
 * [Cosa si intende con previsione?](Cosa-si-intende-con-previsione)
 * [Dati di sorveglianza (InfluNet)](Dati-di-sorveglianza-(InfluNet))
