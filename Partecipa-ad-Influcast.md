@@ -1,5 +1,3 @@
-# Adesione a Influcast.
-
 Ogni gruppo, persona o istituzione che desidera partecipare a Influcast e fornire previsioni settimanali sull'andamento della stagione influenzale deve:
 
 1. Fornire le seguenti informazioni per ciascun modello con cui intende partecipare:
