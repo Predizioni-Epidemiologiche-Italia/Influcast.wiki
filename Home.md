@@ -8,6 +8,7 @@ Per visualizzare previsioni e rapporti, visitate il [sito web del progetto](http
 Questa wiki contiene dettagli tecnici necessari per inviare previsioni a Influcast.
 
 ### Contenuti della Wiki
+* [Come posso partecipare ad Influcast?](Come-posso-partecipare-ad-Influcast%3F)
 * [Partecipa ad Influcast](Partecipa-ad-Influcast)
 * [Cosa si intende con previsione?](Cosa-si-intende-con-previsione%3F)
 * [Struttura del repository](Struttura-del-repository)
