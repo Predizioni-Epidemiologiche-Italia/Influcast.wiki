@@ -8,7 +8,7 @@ For forecast visualisations and reports, go to the [project website](https://inf
 This Wiki contains technical details required for submitting forecasts to the Influcast
 
 ### Wiki Contents
-* [What is a Prediction?](What-is-a-Prediction?)
+* [What is a Prediction?](What-is-a-Prediction%3F)
 * [Repository Structure](Repository-Structure)
 * [Surveillance Data (InfluNet)](Surveillance-data-(InfluNet))
 * [Submission Format](Submission-Format)
