@@ -42,7 +42,7 @@ Le prime due colonne indicano l'anno e la settimana a cui si riferisce il dato d
 
 Per comodità i file più recenti sono contenuti in una cartella `latest` all'interno della cartella per la stagione in corso (esempio: `sorveglianza/2023-2024/latest`). Ad esempio, per accedere al dato più aggiornato per l'Italia in Python basterà: 
 
-```
+```python
 import pandas as pd
 
 df_italia_latest = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/2023-2024/latest/italia-latest.csv")
