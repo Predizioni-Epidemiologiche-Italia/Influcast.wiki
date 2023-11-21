@@ -16,7 +16,7 @@ Vai al repository [`Influcast`](https://github.com/Predizioni-Epidemiologiche-It
 3. Aggiungi al commit un nome significativo, seleziona l'opzione "Commit directly to the main branch" e clicca su `Commit changes` per confermare le modifiche al tuo fork locale.
 
 *Poiché le modifiche sono caricate nel fork locale, puoi aprire una Pull Request (PR).*
-​
+
 4. Vai alla cartella principale del tuo repository forkato e clicca su `Contribute / Open pull request`.
 ​
 5. (Verifica che il `base repository` sia il repository principale e il `head repository` sia il tuo fork).
