@@ -16,8 +16,7 @@ I file delle previsioni dovranno essere dei file CSV (comma-separated values) co
 - valore
 
 
-__anno__, __settimana__: l'anno e la settimana a cui si riferisce la previsione, indicati come numeri interi. Questi devono corrispondere all'anno e alla settimana del report di sorveglianza. Devono inoltre essere gli stessi utilizzati nel nome del file (a meno dello 0 iniziale per le prime 9 settimane dell'anno).
-Per comodità di riferimento il file `previsioni/settimane_<stagione>.csv` riporta tutte le settimane possibili per la stagione, indicando per ciascuna settimana: anno, numero della settimana, data di inizio e data di fine. 
+__anno__, __settimana__: l'anno e la settimana a cui si riferisce la previsione, indicati come numeri interi. Questi devono corrispondere all'anno e alla settimana del report di sorveglianza. Devono inoltre essere gli stessi utilizzati nel nome del file (a meno dello 0 iniziale per le prime 9 settimane dell'anno). Per facilitare il riferimento, nel file [`supporting-files/forecasting_weeks.csv`](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/blob/main/supporting-files/forecasting_weeks.csv) sono elencati, per i diversi round di previsione, i valori di __anno__, __settimana__, e le date relative ai vari orizzonti previsionali. Inoltre, il file `previsioni/settimane_<stagione>.csv` riporta tutte le settimane possibili per la stagione, indicando per ciascuna settimana: anno, numero della settimana, data di inizio e data di fine. 
 
 
 __luogo__: un codice di due caratteri (una stringa) che indica il luogo a cui si riferisce la previsione. I valori ammessi sono i seguenti: IT, 01, 02, 03, 04, 05, 06 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21. Il codice IT indica la previsione a livello nazionale, mentre i codici da 01 a 21 si riferiscono alle regioni secondo la seguente mappatura:
