@@ -43,6 +43,7 @@ __luogo__: un codice di due caratteri (una stringa) che indica il luogo a cui si
 - 20 : Valle d'Aosta
 - 21 : Veneto
 
+Per agevolare la consultazione, nel file [supporting-files/region_codes.csv](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/blob/main/supporting-files/region_codes.csv) sono fornite le associazioni tra regioni e i rispettivi codici. 
 
 __tipo_valore__: questo campo deve sempre contenere la stringa 'quantile'. (Il campo è ridondante in quanto attualmente tutte le previsioni saranno fornite sotto forma di quantili, ma è presente per garantire la compatibilità con infrastrutture simili a livello europeo).
 
