@@ -23,4 +23,4 @@ Vai al repository [`Influcast`](https://github.com/Predizioni-Epidemiologiche-It
 ​
 6. Inserisci come titolo della PR il nome del tuo team, il nome del modello e la data di sottomissione, e poi clicca su `Create pull request`.
 ​
-7. Attendi la convalida e la fusione.
+7. Attendi la convalida e il merge.
