@@ -59,3 +59,14 @@ __valore__: un numero decimale che indica la previsione, ovvero il valore dell'i
 
 
 Ad esempio, i quantili di ordine 0.025 e 0.975 per una determinata settimana ed un determinato luogo devono rappresentare il 95% dei valori stimati, corrispondenti ad un intervallo di confidenza del 95%.
+
+### Esempio
+La seguente cella mostra alcune righe da un esempio di file CSV conforme al formato richiesto:
+
+    anno,settimana,luogo,tipo_valore,id_valore,orizzonte,valore
+    2023,45,IT,quantile,0.975,1,0.982
+    2023,45,IT,quantile,0.975,2,0.995
+    2023,45,IT,quantile,0.975,3,1.084
+    2023,45,IT,quantile,0.975,4,1.174
+    2023,45,IT,quantile,0.5,1,0.934
+    2023,45,IT,quantile,0.5,2,0.956
