@@ -44,6 +44,8 @@ __luogo__: a two-character code (a string) indicating the location to which the 
 - 20 : Valle d'Aosta
 - 21 : Veneto
 
+To facilitate reference, the file [supporting-files/region_codes.csv](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/blob/main/supporting-files/region_codes.csv) contains the correspondence between regions and their codes.
+
 
 __tipo_valore__: this field must always contain the string 'quantile'. (The field is redundant since all forecasts will currently be provided in the form of quantiles, but it is present to ensure compatibility with similar infrastructures at the European level).
 
