@@ -14,5 +14,5 @@ This Wiki contains technical details required for submitting forecasts to the In
 * [Surveillance Data (RespiVirNet)](Surveillance-data-(RespiVirNet))
 * [Submission Format](Submission-Format)
 * How to Submit to Influcast
-   * [Submitting using GitHub Website]()
-   * [Submitting using GitHub Command line]()
+   * [Submitting using GitHub Website](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Submitting-using-GitHub-Website)
+   * [Submitting using GitHub Command line](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Submitting-using-GitHub-Command-line)
