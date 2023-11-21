@@ -1,6 +1,6 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Submitting-using-GitHub-Command-line)
 
-I nuovi dati delle previsioni devono essere inviati tramite pull request da una versione forkata di questo repository. Ciò attiverà tutti i controlli di convalida per garantire un'acquisizione delle previsioni riuscita. L'utilizzo della riga di comando richiede una certa competenza tecnica e una conoscenza del framework git. Se non ti senti sicuro, dovresti [inviare tramite il sito web di GitHub](Submitting-using-GitHub-Website).
+I nuovi dati delle previsioni devono essere inviati tramite pull request da una versione forkata di questo repository. Questo attiverà tutti i controlli di convalida per garantire un'acquisizione delle previsioni riuscita. L'utilizzo della riga di comando richiede una certa competenza tecnica e una conoscenza del framework git. Se non ti senti sicuro, dovresti [inviare tramite il sito web di GitHub](Submitting-using-GitHub-Website).
 
 ### Alla tua prima sottomissione
 1. Installa il [GitHub cli](https://cli.github.com/).
