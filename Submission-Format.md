@@ -60,3 +60,21 @@ __valore__: a decimal number indicating the forecast, that is, the estimated wee
 
 
 For example, the 0.025 and 0.975 order quantiles for a given week and location must represent 95% of the estimated values, corresponding to a 95% confidence interval.
+
+### Example
+- anno
+- settimana
+- luogo
+- tipo_valore
+- id_valore
+- orizzonte
+- valore
+The following shows a few lines from an example CSV file complying with the required format:
+
+    anno,settimana,luogo,tipo_valore,id_valore,orizzonte,valore
+    2023,45,IT,quantile,0.975,1,0.982
+    2023,45,IT,quantile,0.975,2,0.995
+    2023,45,IT,quantile,0.975,3,1.084
+    2023,45,IT,quantile,0.975,4,1.174
+    2023,45,IT,quantile,0.5,1,0.934
+    2023,45,IT,quantile,0.5,2,0.956
