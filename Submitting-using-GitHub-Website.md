@@ -8,7 +8,7 @@ Go to the [`Influcast`](https://github.com/Predizioni-Epidemiologiche-Italia/Inf
 ​
 ​
 ### For every weekly Submissions
-​
+
 1. Sync your copy of the repository clicking the `Sync fork` button (in the root page of the repository). 
 ​
 2. Navigate to your `<team>-<model>` submission folder under `previsioni` and click on the `AddFile / Upload files` button in the upper-right corner; then drag and drop your forecast file (or chose it using the file browser).
