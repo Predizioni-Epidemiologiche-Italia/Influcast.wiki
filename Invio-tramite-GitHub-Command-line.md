@@ -57,4 +57,4 @@ I nuovi dati delle previsioni devono essere inviati tramite pull request da una 
    gh pr create
    ```
 
-6. Attendi la convalida e la fusione.
+6. Attendi la convalida e il merge.
