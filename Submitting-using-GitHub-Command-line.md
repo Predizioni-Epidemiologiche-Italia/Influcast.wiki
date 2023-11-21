@@ -46,7 +46,7 @@ New forecast data has to be submitted using pull requests from a forked version 
 	*git commit -m "Commit comment"*
 ​
 5. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the `Influcast` repository. Please use your team name, model name and submission date as the *title* of the pull request:
-​
-	*gh pr create*
+
+        *gh pr create*
 ​
 6. Wait for validation and merge.
