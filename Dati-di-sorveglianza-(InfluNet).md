@@ -39,3 +39,11 @@ I file saranno in formato CSV (comma-separated values) e conterranno le seguenti
 - numero_assistiti
 
 Le prime due colonne indicano l'anno e la settimana a cui si riferisce il dato di sorveglianza; la terza è un numero decimale che indica l'incidenza rilevata per 1000 assistiti; la quarta e la quinta rappresentano rispettivamente il numero di casi rilevati e il numero di assistiti cui è riferito. 
+
+Per comodità i file più recenti sono contenuti in una cartella `latest` all'interno della cartella per la stagione in corso (esempio: `sorveglianza/2023-2024/latest`). Ad esempio, per accedere al dato più aggiornato per l'Italia in Python basterà: 
+
+```
+import pandas as pd
+
+df_italia_latest = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/2023-2024/latest/italia-latest.csv")
+```
