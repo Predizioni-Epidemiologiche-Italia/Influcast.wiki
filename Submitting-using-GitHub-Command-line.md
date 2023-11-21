@@ -1,3 +1,5 @@
+[![en](https://img.shields.io/badge/lang-it-yellow.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Home)
+
 New forecast data has to be submitted using pull requests from a forked version of this repository. This will trigger all the validation checks to ensure a successful acquisition of the forecasts. Using the command line requires some technical expertise and some knowledge of the git framework. If you are not confident you shall [submit using GitHub Website](Submitting-using-GitHub-Website).
 ​
 ### On your first Submission
