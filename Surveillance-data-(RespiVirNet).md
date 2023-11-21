@@ -1,7 +1,7 @@
 [![it](https://img.shields.io/badge/lang-it-yellow.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Dati-di-sorveglianza-(RespiVirNet))
 
 
-Surveillance data will be updated in the repository every Friday, following the publication of the RespiVirNet Report by the Higher Institute of Health. The data provided in a specific week are related to the values reported in the previous week.
+Surveillance data will be updated in the repository every Friday, following the publication of the RespiVirNet Report by the Higher Institute of Health. The data provided in a specific week are related to the values reported in the previous week. As an example, the RespiVirNet bulletin for week 45, labeled as `2023-45`, is published in week 46.
 Inside the `sorveglianza/` folder that is located at the first level of the repository, there will be a folder for the current season (example: `sorveglianza/2023-2024/`), inside which the following files will be uploaded every week:
 
 - `italia-YYYY_WW.csv`
@@ -27,7 +27,7 @@ Inside the `sorveglianza/` folder that is located at the first level of the repo
 - `valle_d_aosta-YYYY_WW.csv`
 - `veneto-YYYY_WW.csv`
 
-Where `YYYY` represents the year and `WW` the week indicated with two digits (i.e., prefixing 0 for the first 9 weeks).
+Where `YYYY` represents the year and `WW` the week indicated with two digits (i.e., prefixing 0 for the first 9 weeks) of the last RespiVirNet report.
 
 Each file will contain the incidence values reported by the Integrated Influenza Surveillance System from the start of the flu season up to the corresponding week (the week before the current one).
 The files will be in CSV (comma-separated values) format and will contain the following columns:
