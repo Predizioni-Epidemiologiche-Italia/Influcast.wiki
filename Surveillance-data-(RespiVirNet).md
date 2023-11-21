@@ -1,4 +1,4 @@
-[![it](https://img.shields.io/badge/lang-it-yellow.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Dati-di-sorveglianza-(InfluNet))
+[![it](https://img.shields.io/badge/lang-it-yellow.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Dati-di-sorveglianza-(RespiVirNet))
 
 
 Surveillance data will be updated in the repository every Friday, following the publication of the RespiVirNet Report by the Higher Institute of Health. The data provided in a specific week are related to the values reported in the previous week.
