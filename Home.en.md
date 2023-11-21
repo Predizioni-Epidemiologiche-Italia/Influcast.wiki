@@ -11,5 +11,5 @@ This Wiki contains technical details required for submitting forecasts to the In
 * [How to join Influcast](How-to-join-Influcast)
 * [What is a Prediction?](What-is-a-Prediction%3F)
 * [Repository Structure](Repository-Structure)
-* [Surveillance Data (InfluNet)](Surveillance-data-(InfluNet))
+* [Surveillance Data (RespiVirNet)](Surveillance-data-(RespiVirNet))
 * [Submission Format](Submission-Format)
