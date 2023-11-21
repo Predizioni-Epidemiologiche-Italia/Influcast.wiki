@@ -17,7 +17,7 @@ The forecast files must be CSV (comma-separated values) files with the following
 
 
 __anno__, __settimana__: the year and the week to which the forecast refers, indicated as integers. These must correspond to the year and the week of the surveillance report. They must also be the same ones used in the file name (minus the initial 0 for the first 9 weeks of the year).
-For ease of reference, the `previsioni/settimane_<season>.csv` file lists all possible weeks for the season, indicating for each week: year, week number, start date, and end date.
+For ease of reference, the file [supporting-files/forecasting_weeks.csv](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/blob/main/supporting-files/forecasting_weeks.csv) contains, for various forecasting rounds, the values of __anno__, __settimana__, and the dates corresponding to different forecasting horizons. Additionally, the `previsioni/settimane_<season>.csv` file lists all possible weeks for the season, indicating for each week: year, week number, start date, and end date.
 
 
 __luogo__: a two-character code (a string) indicating the location to which the forecast refers. The allowed values are: IT, 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21. The IT code indicates the national level forecast, while the codes from 01 to 21 refer to the regions according to the following mapping:
