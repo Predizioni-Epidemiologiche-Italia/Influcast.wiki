@@ -1,7 +1,7 @@
-[![it](https://img.shields.io/badge/lang-it-yellow.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Dati-di-sorveglianza-(InfluNet))
+[![it](https://img.shields.io/badge/lang-it-yellow.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Dati-di-sorveglianza-(RespiVirNet))
 
 
-Surveillance data will be updated in the repository every Friday, following the publication of the InfluNet Report by the Higher Institute of Health. The data provided in a specific week are related to the values reported in the previous week.
+Surveillance data will be updated in the repository every Friday, following the publication of the RespiVirNet Report by the Higher Institute of Health. The data provided in a specific week are related to the values reported in the previous week.
 Inside the `sorveglianza/` folder that is located at the first level of the repository, there will be a folder for the current season (example: `sorveglianza/2023-2024/`), inside which the following files will be uploaded every week:
 
 - `italia-YYYY_WW.csv`
