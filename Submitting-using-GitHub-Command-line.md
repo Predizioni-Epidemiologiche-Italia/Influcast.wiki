@@ -6,12 +6,10 @@ New forecast data has to be submitted using pull requests from a forked version 
 1. Install the [GitHub cli](https://cli.github.com/).
 ​
 2. Authenticate your user using the GitHub cli:
- 
-	*gh auth login*
+
+        *gh auth login*
 ​
-	To do so you need first to create a *Personal access token* (info [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)) with at least the _repo_, _workflow_ and _admin:org_ scopes enabled.
-	
-	(You might be asked by the GitHub cli to authenticate again after some time). 
+To do so you need first to create a *Personal access token* (info [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)) with at least the _repo_, _workflow_ and _admin:org_ scopes enabled. You might be asked by the GitHub cli to authenticate again after some time. 
 ​
 3. [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `Influcast` repository using the GitHub cli:
 	
