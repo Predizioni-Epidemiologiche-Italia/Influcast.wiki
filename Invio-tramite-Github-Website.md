@@ -1,6 +1,6 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Submitting-using-GitHub-Website)
 
-I nuovi dati delle previsioni devono essere inviati tramite pull request da una versione forkata di questo repository. Ciò attiverà tutti i controlli di convalida per garantire un'acquisizione delle previsioni riuscita.
+I nuovi dati delle previsioni devono essere inviati tramite pull request da una versione forkata di questo repository. Questo attiverà tutti i controlli di convalida per garantire un upload corretto delle previsioni.
 
 ### Alla prima sottomissione
 ​
@@ -11,11 +11,11 @@ Vai al repository [`Influcast`](https://github.com/Predizioni-Epidemiologiche-It
 
 1. Sincronizza la tua copia del repository cliccando sul pulsante `Sync fork` (nella pagina principale del repository).
 ​
-2. Vai alla cartella della tua sottomissione `<team>-<model>` sotto `previsioni` e clicca sul pulsante `AddFile / Upload files` nell'angolo in alto a destra; quindi trascina e rilascia il tuo file di previsione (o selezionalo utilizzando il browser dei file).
+2. Vai alla cartella della tua sottomissione `<team>-<model>` sotto `previsioni` e clicca sul pulsante `Add file / Upload files` nell'angolo in alto a destra; quindi trascina e rilascia il tuo file di previsione (o selezionalo utilizzando il browser dei file).
 ​
-3. Dà al commit un nome significativo, seleziona l'opzione "Commit directly to the main branch" e clicca su `Commit changes` per confermare le modifiche al tuo fork locale.
+3. Aggiungi al commit un nome significativo, seleziona l'opzione "Commit directly to the main branch" e clicca su `Commit changes` per confermare le modifiche al tuo fork locale.
 ​
-   *Poiché le tue modifiche sono caricate nel fork locale, devi aprire una Pull Request.*
+   *Poiché le modifiche sono caricate nel fork locale, puoi aprire una Pull Request (PR).*
 ​
 4. Vai alla cartella principale del tuo repository forkato e clicca su `Contribute / Open pull request`.
 ​
