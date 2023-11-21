@@ -1,7 +1,6 @@
 New forecast data has to be submitted using pull requests from a forked version of this repository. This will trigger all the validation checks to ensure a successful acquisition of the forecasts. Using the command line requires some technical expertise and some knowledge of the git framework. If you are not confident you shall [submit using GitHub Website](Submitting-using-GitHub-Website).
 ​
 ### On your first Submission
-​
 1. Install the [GitHub cli](https://cli.github.com/).
 ​
 2. Authenticate your user using the GitHub cli:
@@ -21,7 +20,7 @@ New forecast data has to be submitted using pull requests from a forked version 
 	*gh repo set-default Predizioni-Epidemiologiche-Italia/Influcast*
 ​
 ### For every weekly Submission
-​
+
 1. Be sure your local fork is up to date with the original repo, syncing it:
 	
 	*git checkout main*
