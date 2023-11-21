@@ -15,7 +15,7 @@ Go to the [`Influcast`](https://github.com/Predizioni-Epidemiologiche-Italia/Inf
 ​
 3. Give the commit a meaningful name, select "Commit directly to the main branch" option and click `Commit changes` to commit changes to your local fork.
 
-*Since your changes are uploaded to the local fork, you need to open a Pull Request.*
+*Since your changes are uploaded to the local fork, you need to open a Pull Request (PR).*
 
 4. Move to your forked repository main folder and click on `Contribute / Open pull request` button.
 ​
