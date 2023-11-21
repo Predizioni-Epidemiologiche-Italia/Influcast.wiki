@@ -14,7 +14,8 @@ To do so you need first to create a *Personal access token* (info [here](https:/
 3. [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `Influcast` repository using the GitHub cli:
 
         *gh repo fork Predizioni-Epidemiologiche-Italia/Influcast --clone=true*
- 
+
+
 4. Set the default remote repository to use when querying the GitHub API for the locally cloned repository to `Influcast`:
 
         *gh repo set-default Predizioni-Epidemiologiche-Italia/Influcast*
