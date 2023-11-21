@@ -1,1 +1,1 @@
-todo
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Submitting-using-GitHub-Command-line)
