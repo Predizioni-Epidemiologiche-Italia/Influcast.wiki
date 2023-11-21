@@ -9,8 +9,9 @@
 * [Struttura del repository](Struttura-del-repository)
 * [Dati di sorveglianza (RespiVirNet)](Dati-di-sorveglianza-(RespiVirNet))
 * [Formato richiesto per l'invio dei dati delle previsioni](Formato-richiesto-per-l'invio-dei-dati-delle-previsioni)
-* [Procedura di Invio delle Previsioni a Influcast](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Procedura-di-Invio-delle-Previsioni-a-Influcast)
-
+* Procedura di Invio delle Previsioni a Influcast
+   * [Invio tramite Github Website](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Invio-tramite-Github-Website)
+   * [Invio tramite GitHub Command line](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Invio-tramite-GitHub-Command-line)
 
 
 <div align="left">
