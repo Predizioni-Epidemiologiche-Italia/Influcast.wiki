@@ -1,12 +1,11 @@
 New forecast data has to be submitted using pull requests from a forked version of this repository. This will trigger all the validation checks to ensure a successful acquisition of the forecasts.
+
+## On your first Submission
+​
+Go to the [`Influcast`](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast) repository on GitHub and click on the `Fork` button to create your personal copy of the repository.
 ​
 ​
-BEFORE THE FIRST SUBMISSION
-​
-Go to the [`Influcast `](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast) repository on GitHub and click on the `Fork` button to create your personal copy of the repository.
-​
-​
-FOR EVERY WEEKLY SUBMISSION
+## Fore weekly Submissions
 ​
 1. Sync your copy of the repository clicking the `Sync fork` button (in the root page of the repository). 
 ​
