@@ -37,7 +37,7 @@ I file saranno in formato CSV (comma-separated values) e conterranno le seguenti
 - numero_casi
 - numero_assistiti
 
-Le prime due colonne indicano l'anno e la settimana a cui si riferisce il dato di sorveglianza; la terza è un numero decimale che indica l'incidenza rilevata per 1000 assistiti; la quarta e la quinta rappresentano rispettivamente il numero di casi rilevati e il numero di assistiti cui è riferito. 
+Le prime due colonne indicano l'anno e la settimana a cui si riferisce il dato di sorveglianza; la terza è un numero decimale che indica l'incidenza rilevata per 1000 assistiti; la quarta e la quinta rappresentano rispettivamente il numero di casi rilevati e il numero di assistiti cui è riferito. Se i dati per una specifica data sono assenti, la corrispondente riga sarà mancante nel dataset.
 
 **Nota**: per facilitare l'accesso ai dati più recenti, è possibile trovare i file più aggiornati all'interno della cartella denominata `latest` all'interno della directory corrispondente alla stagione in corso (i.e., `sorveglianza/2023-2024/latest`). Ad esempio, per recuperare il dato più recente per l'Italia utilizzando Python, è sufficiente eseguire le seguenti righe di codice:
 
