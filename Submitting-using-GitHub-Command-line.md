@@ -45,7 +45,7 @@
 
 5. **Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork)** to the main branch of the `Influcast` repository. Please use your team name, model name, and submission date as the *title* of the pull request:
    ```bash
-   gh pr create
+   gh pr create --title "<team>-<model>-YYYYMMDD" --body "Weekly submission"
    ```
 
 6. **Wait for validation and merge.**
