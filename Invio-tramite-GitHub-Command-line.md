@@ -54,7 +54,7 @@ I nuovi dati delle previsioni devono essere inviati tramite pull request da una 
 5. Invia una [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) al branch principale del repository `Influcast`. Usa il nome del tuo team, il nome del modello e la data di sottomissione come *titolo* della pull request:
 
    ```bash
-   gh pr create --title "\<team>\-\<model>\-YYYYMMDD" --body "Invio settimanale"
+   gh pr create --title "<team>-<model>-YYYYMMDD" --body "Invio settimanale"
    ```
 
 6. Attendi la convalida e il merge.
