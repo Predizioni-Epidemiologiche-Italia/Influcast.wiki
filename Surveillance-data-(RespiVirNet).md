@@ -38,7 +38,7 @@ The files will be in CSV (comma-separated values) format and will contain the fo
 - numero_casi
 - numero_assistiti
 
-The first two columns indicate the year and the week to which the surveillance data refers; the third is a decimal number that indicates the incidence detected per 1000 patients; the fourth and fifth represent the number of detected cases and the number of patients referred to, respectively.
+The first two columns indicate the year and the week to which the surveillance data refers; the third is a decimal number that indicates the incidence detected per 1000 patients; the fourth and fifth represent the number of detected cases and the number of patients referred to, respectively. If the data for a specific date is missing, the corresponding row will be absent in the dataset.
 
 **Note**: To facilitate access to the latest data, you can find the most updated files within the folder named `latest` in the directory corresponding to the current season (i.e., `sorveglianza/2023-2024/latest`). For instance, to retrieve the latest data for Italy using Python, simply execute the following lines of code:
 
