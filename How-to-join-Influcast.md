@@ -4,8 +4,10 @@ Any group, individual, or institution that wishes to participate in Influcast an
 
 1. Provide the following information for each model they intend to participate with:
 * __Team acronym__: a short string that identifies the group (maximum 16 characters; only letters, numbers, and _ are allowed). This string will be used for weekly uploads and to organize the GitHub repository. It must be the same for each model of the group/person/institution.
-* __Team description (in Italian)__: full name, organization it is part of, people, etc. This description will be displayed on the platform.
-* __Team description (in English)__: full name, organization it is part of, people, etc. This description will be displayed on the platform.
+* __Team name (in Italian)__: full name of the team or institution (maximum 160 characters). This will be displayed on the platform.
+* __Team name (in English)__: full name of the team or institution (maximum 160 characters). This will be displayed on the platform.
+* __Team description (in Italian)__: description of the team, of the organization it is part of, people, etc. This description will be displayed on the platform.
+* __Team description (in English)__: description of the team, of the organization it is part of, people, etc. This description will be displayed on the platform.
 * __Model acronym__: a short string that identifies the model (maximum 16 characters; only letters, numbers, and _ are allowed). This string will be used for weekly uploads and to organize the GitHub repository.
 * __Model name__: the extended denomination of the model. This name will be displayed on the platform.
 * __Model description (in Italian)__: a description of the model that summarizes the methodology used; it may include links to web pages.
