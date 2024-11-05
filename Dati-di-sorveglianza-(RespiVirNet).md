@@ -65,7 +65,9 @@ Ciascun file conterrà i valori per il target di riferimento dall'inizio della s
 ```python
 import pandas as pd
 
+# ILI+ Flu A
 df_italia_latest_FLU_A = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/ILI+_FLU/2024-2025/latest/italia-latest-ILI+_FLU_A.csv")
 
+# ILI+ Flu B
 df_italia_latest_FLU_B = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/ILI+_FLU/2024-2025/latest/italia-latest-ILI+_FLU_B.csv")
 ```
