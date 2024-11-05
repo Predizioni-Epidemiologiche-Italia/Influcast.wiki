@@ -1,6 +1,8 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Surveillance-data-(RespiVirNet))
 
-I dati della sorveglianza verranno aggiornati nel repository ogni venerdì, in seguito alla pubblicazione del Rapporto RespiVirNet da parte dell'Istituto Superiore di Sanità. I dati forniti in una specifica settimana sono riferiti ai valori riportati nella settimana precedente. A titolo di esempio, il bollettino RespiVirNet relativo alla settimana 45, contrassegnato come `2023-45`, viene pubblicato nella settimana 46. All'interno della cartella `sorveglianza/` che si trova al primo livello del repository sarà presente una cartella per la stagione in corso (esempio: `sorveglianza/2023-2024/`), all'interno della quale verranno verranno caricati ogni settimana i seguenti file:
+I dati della sorveglianza verranno aggiornati nel repository ogni venerdì, in seguito alla pubblicazione del Rapporto RespiVirNet da parte dell'Istituto Superiore di Sanità. I dati forniti in una specifica settimana sono riferiti ai valori riportati nella settimana precedente. A titolo di esempio, il bollettino RespiVirNet relativo alla settimana 45, contrassegnato come `2023-45`, viene pubblicato nella settimana 46. All'interno della cartella `sorveglianza/` che si trova al primo livello del repository sono presenti due cartelle, `ILI/` e `ILI+_FLU/` che contengono i dati di sorveglianza per i diversi target di previsione (maggiori dettagli al fondo).
+
+All'interno della della cartella per ciascun target sarà presente una cartella per la stagione in corso (esempio: `sorveglianza/ILI/2024-2025/`), all'interno della quale verranno verranno caricati ogni settimana i seguenti file:
 
 - `italia-YYYY_WW.csv`
 - `abruzzo-YYYY_WW.csv`
@@ -28,7 +30,9 @@ I dati della sorveglianza verranno aggiornati nel repository ogni venerdì, in s
 Dove `YYYY` rappresenta l'anno e `WW` la settimana indicata con due cifre (ovvero anteponendo lo 0 per le prime 9 settimane) dell'ultimo bollettino RespiVirNet. 
 
 
-Ciascun file conterrà i valori di incidenza riportati dal Sistema di Sorveglianza Integrata dell’Influenza dall'inizio della stagione influenzale fino alla settimana corrispondente (settimana precedente a quella corrente).
+Ciascun file conterrà i valori per il target di riferimento dall'inizio della stagione influenzale fino alla settimana corrispondente (settimana precedente a quella corrente).
+
+### ILI 
 I file saranno in formato CSV (comma-separated values) e conterranno le seguenti colonne:
 
 - anno
