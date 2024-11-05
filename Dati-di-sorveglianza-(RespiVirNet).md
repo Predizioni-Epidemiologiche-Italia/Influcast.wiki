@@ -34,7 +34,7 @@ import pandas as pd
 df_italia_latest = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/ILI/2024-2025/latest/italia-latest.csv")
 ```
 
-## Target di previsione: ILI+ (Flu)
+## Target di previsione: ILI+ (Flu A e B)
 Il target di previsione `ILI+_FLU` rappresenta l'incidenza settimanale di sindromi simil-influenzali per 1000 assistiti riconducibili a virus influenzali (A e B). In particolare è calcolato separatamente per Influenza di tipo A e B secondo la seguente formula: 
 
 **$ILI+(FLU_A) = ILI \times \frac{positives_{Flu A}}{total \ positives}$**
