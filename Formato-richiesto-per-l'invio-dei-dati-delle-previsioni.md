@@ -14,6 +14,7 @@ I file delle previsioni dovranno essere dei file CSV (comma-separated values) co
 - id_valore
 - orizzonte
 - valore
+- target
 
 
 __anno__, __settimana__: l'anno e la settimana a cui si riferisce la previsione, indicati come numeri interi. Questi devono corrispondere all'anno e alla settimana del report di sorveglianza. Devono inoltre essere gli stessi utilizzati nel nome del file (a meno dello 0 iniziale per le prime 9 settimane dell'anno). Per facilitare il riferimento, nel file [`supporting-files/forecasting_weeks.csv`](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/blob/main/supporting-files/forecasting_weeks.csv) sono elencati, per i diversi round di previsione, i valori di __anno__, __settimana__, e le date relative ai vari orizzonti previsionali. Inoltre, il file `previsioni/settimane_<stagione>.csv` riporta tutte le settimane possibili per la stagione, indicando per ciascuna settimana: anno, numero della settimana, data di inizio e data di fine. 
@@ -50,23 +51,24 @@ __tipo_valore__: questo campo deve sempre contenere la stringa 'quantile'. (Il c
 
 __id_valore__: il quantile per il quale si indicano i valori delle previsioni nella colonna _valore_, nella forma di numero decimale compreso tra 0 e 1. Per ciascuna previsione è obbligatorio indicare i valori per i seguenti quantili: 0.01, 0.025, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.975, 0.99.
 
+Ad esempio, i quantili di ordine 0.025 e 0.975 per una determinata settimana ed un determinato luogo devono rappresentare il 95% dei valori stimati, corrispondenti ad un intervallo di confidenza del 95%.
+
 
 __orizzonte__: un numero intero che indica la settimana obiettivo della previsione, a partire dalla settimana di riferimento corrispondente al report di sorveglianza. I valori ammessi saranno quindi 1, 2, 3 e 4 ad indicare, rispettivamente, la previsione ad una settimana, a due settimane, a tre settimane o a quattro settimane.
 
 
 __valore__: un numero decimale che indica la previsione, ovvero il valore dell'incidenza settimanale stimato (casi settimanali per 1000 assistiti) al termine della settimana (la domenica) indicata nella colonna _orizzonte_, per il quantile e il luogo indicati nelle colonne _id_valore_ e _luogo_.
 
+__target__: una stringa che indica il target a cui la predizione fa riferimento. Può assumere i valori `ILI`, `ILI+_FLU_A`, e `ILI+_FLU_B`. Le previsioni per target diversi devono essere incluse nello stesso file. 
 
-
-Ad esempio, i quantili di ordine 0.025 e 0.975 per una determinata settimana ed un determinato luogo devono rappresentare il 95% dei valori stimati, corrispondenti ad un intervallo di confidenza del 95%.
 
 ### Esempio
 La seguente cella mostra alcune righe da un esempio di file CSV conforme al formato richiesto:
 
-    anno,settimana,luogo,tipo_valore,id_valore,orizzonte,valore
-    2023,45,IT,quantile,0.975,1,0.982
-    2023,45,IT,quantile,0.975,2,0.995
-    2023,45,IT,quantile,0.975,3,1.084
-    2023,45,IT,quantile,0.975,4,1.174
-    2023,45,IT,quantile,0.5,1,0.934
-    2023,45,IT,quantile,0.5,2,0.956
+    anno,settimana,luogo,tipo_valore,id_valore,orizzonte,valore,target
+    2023,45,IT,quantile,0.975,1,0.982,ILI
+    2023,45,IT,quantile,0.975,2,0.995,ILI
+    2023,45,IT,quantile,0.975,3,1.084,ILI
+    2023,45,IT,quantile,0.975,4,1.174,ILI
+    2023,45,IT,quantile,0.5,1,0.934,ILI+_FLU_A
+    2023,45,IT,quantile,0.5,2,0.956,ILI+_FLU_A
