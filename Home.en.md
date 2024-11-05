@@ -11,7 +11,7 @@ This Wiki contains technical details required for submitting forecasts to the In
 * [How to join Influcast](How-to-join-Influcast)
 * [What is a Prediction?](What-is-a-Prediction%3F)
 * [Repository Structure](Repository-Structure)
-* [Surveillance Data (RespiVirNet)](Surveillance-data-(RespiVirNet))
+* [Forecast Targets and Surveillance Data](Forecast-Targets-and-Surveillance-Data)
 * [Submission Format](Submission-Format)
 * How to Submit to Influcast
    * [Submitting using GitHub Website](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Submitting-using-GitHub-Website)
