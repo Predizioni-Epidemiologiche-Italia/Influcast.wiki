@@ -32,7 +32,8 @@ Dove `YYYY` rappresenta l'anno e `WW` la settimana indicata con due cifre (ovver
 
 Ciascun file conterrà i valori per il target di riferimento dall'inizio della stagione influenzale fino alla settimana corrispondente (settimana precedente a quella corrente).
 
-### ILI 
+## ILI
+
 I file saranno in formato CSV (comma-separated values) e conterranno le seguenti colonne:
 
 - anno
