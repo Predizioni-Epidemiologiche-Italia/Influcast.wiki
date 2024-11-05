@@ -66,10 +66,10 @@ __target__: a string indicating the target to which the prediction refers. It ca
 ### Example
 The following shows a few lines from an example CSV file complying with the required format:
 
-    anno,settimana,luogo,tipo_valore,id_valore,orizzonte,valore
-    2023,45,IT,quantile,0.975,1,0.982
-    2023,45,IT,quantile,0.975,2,0.995
-    2023,45,IT,quantile,0.975,3,1.084
-    2023,45,IT,quantile,0.975,4,1.174
-    2023,45,IT,quantile,0.5,1,0.934
-    2023,45,IT,quantile,0.5,2,0.956
+    anno,settimana,luogo,tipo_valore,id_valore,orizzonte,valore,target
+    2023,45,IT,quantile,0.975,1,0.982,ILI
+    2023,45,IT,quantile,0.975,2,0.995,ILI
+    2023,45,IT,quantile,0.975,3,1.084,ILI
+    2023,45,IT,quantile,0.975,4,1.174,ILI
+    2023,45,IT,quantile,0.5,1,0.934,ILI+_FLU_A
+    2023,45,IT,quantile,0.5,2,0.956,ILI+_FLU_A
