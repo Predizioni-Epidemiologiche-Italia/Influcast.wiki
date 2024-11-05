@@ -55,8 +55,7 @@ __id_valore__: the quantile for which the forecast values are indicated in the _
 For example, the 0.025 and 0.975 order quantiles for a given week and location must represent 95% of the estimated values, corresponding to a 95% confidence interval.
 
 
-
-__orizzonte__: an integer indicating the target week of the forecast, starting from the reference week corresponding to the surveillance report. Therefore, the allowed values will be 1, 2, 3, and 4, indicating the forecast at one week, two weeks, three weeks, or four weeks, respectively.
+__orizzonte__: an integer indicating the target week of the forecast, starting from the reference week corresponding to the surveillance report. Permitted values are -1, 0, 1, 2, 3, and 4. Values -1 and 0 correspond to nowcasting for the last and the second-to-last week. Values 1, 2, 3, and 4 indicate forecasts for one, two, three, or four weeks ahead, respectively.
 
 
 __valore__: a decimal number indicating the forecast, that is, the estimated weekly incidence value (weekly cases per 1000 patients) at the end of the week (on Sunday) indicated in the _orizzonte_ column, for the quantile and the location indicated in the _id_valore_ and _luogo_ columns.
