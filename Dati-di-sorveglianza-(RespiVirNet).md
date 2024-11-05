@@ -44,7 +44,7 @@ Dove:
 - $positives_{Flu A}$: è il numero di campioni risultati positivi a virus influenzali di tipo A in una certa settimana
 - $total \ positives$: è il numero totale di campioni risultati positivi ad un virus respiratorio in una certa settimana
 
-Con calcolo analogo è possibile ottenere $ILI+(FLU_B)$. Il dato di incidenza ILI viene comunicato ogni settimana dall'Istituto Superiore di Sanità mediante il bollettino epidemiologico mentre l'informazione sui campioni positivi viene comunicata settimanalmente tramite il bollettino virologico della sorveglianza integrata RespiVirNet. 
+Con un calcolo analogo è possibile ottenere $ILI+(FLU_B)$. Il dato di incidenza ILI viene comunicato ogni settimana dall'Istituto Superiore di Sanità mediante il bollettino epidemiologico mentre l'informazione sui campioni positivi viene comunicata settimanalmente tramite il bollettino virologico della sorveglianza integrata RespiVirNet. 
 
 I file relativi ai dati di sorveglianza per questo target (sia storici che per la stagione in corso) sono contenuti nella cartella [`sorveglianza/ILI+_FLU/`](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/tree/main/sorveglianza/ILI+_FLU).
 I file sono in formato CSV (comma-separated values) e contengono le seguenti colonne:
