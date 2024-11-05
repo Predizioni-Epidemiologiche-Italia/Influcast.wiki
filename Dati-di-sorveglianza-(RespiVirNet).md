@@ -34,4 +34,4 @@ df_italia_latest = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epi
 ## Target di previsione: ILI+ (Flu)
 Il target di previsione `ILI+_FLU` rappresenta l'incidenza settimanale di sindromi simil-influenzali per 1000 assistiti riconducibili a virus influenzali (A e B). In particolare è calcolato separatamente per Influenza di tipo A e B secondo la seguente formula: 
 
-**$ILI+_FLU_A = ILI \times $**
+**$ILI+(FLU_A) = ILI \times \frac{positives_{Flu A}}{total positives}$**
