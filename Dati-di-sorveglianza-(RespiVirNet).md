@@ -4,7 +4,7 @@ I dati della sorveglianza verranno aggiornati nel repository ogni venerdì, in s
 
 ## Target di previsione: ILI
 
-Il target di previsione `ILI` rappresenta l'incidenza settimanale di sindromi simil-influenzali per 100,000 assistiti. Il dato viene comunicato ogni settimana dall'Istituto Superiore di Sanità mediante il bollettino epidemiologico RespiVirNet. I file relativi ai dati di sorveglianza (sia storici che per la stagione in corso) sono contenuti nella cartella [`sorveglianza/ILI/`](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/tree/main/sorveglianza/ILI)
+Il target di previsione `ILI` rappresenta l'incidenza settimanale di sindromi simil-influenzali per 100,000 assistiti. Il dato viene comunicato ogni settimana dall'Istituto Superiore di Sanità mediante il bollettino epidemiologico RespiVirNet. I file relativi ai dati di sorveglianza per questo target (sia storici che per la stagione in corso) sono contenuti nella cartella [`sorveglianza/ILI/`](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/tree/main/sorveglianza/ILI).
 I file sono in formato CSV (comma-separated values) e contengono le seguenti colonne:
 
 - `anno`: l'anno a cui si riferisce il dato di sorveglianza
