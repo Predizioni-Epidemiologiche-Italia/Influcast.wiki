@@ -1,4 +1,4 @@
-[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Surveillance-data-(RespiVirNet))
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Forecast-Targets-and-Surveillance-Data)
 
 I dati della sorveglianza verranno aggiornati nel repository ogni venerdì, in seguito alla pubblicazione del Rapporto RespiVirNet da parte dell'Istituto Superiore di Sanità. I dati forniti in una specifica settimana sono riferiti ai valori riportati nella settimana precedente. A titolo di esempio, il bollettino RespiVirNet relativo alla settimana 45, contrassegnato come `2023-45`, viene pubblicato nella settimana 46. All'interno della cartella `sorveglianza/`, che si trova al primo livello del repository sono presenti due cartelle, `ILI/` e `ILI+_FLU/` che contengono i dati di sorveglianza per i diversi target di previsione: 
 - `ILI`
