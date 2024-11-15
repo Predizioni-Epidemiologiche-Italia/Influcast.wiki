@@ -19,8 +19,8 @@ I file sono in formato CSV (comma-separated values) e contengono le seguenti col
 
 All'interno della della cartella `sorveglianza/ILI/2024-2025` verranno verranno caricati ogni settimana i seguenti file:
 
-- `italia-YYYY_WW.csv`
-- `[regione]-YYYY_WW.csv`
+- `italia-YYYY_WW-ILI.csv`
+- `[regione]-YYYY_WW-ILI.csv`
 
 Dove `YYYY` rappresenta l'anno, `WW` la settimana indicata con due cifre (ovvero anteponendo lo 0 per le prime 9 settimane) dell'ultimo bollettino RespiVirNet, e `[regione]` può assumere uno dei 21 valori possibili (`abruzzo`, `basilicata`, `calabria`, `campania`, `emilia_romagna`, `friuli_venezia_giulia`, `lazio`, `liguria`, `lombardia`, `marche`, `molise`, `pa_bolzano`, `pa_trento`, `piemonte`, `puglia`, `sardegna`, `sicilia`, `toscana`, `umbria`, `valle_d_aosta`, `veneto`).
 
