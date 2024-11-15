@@ -30,7 +30,7 @@ Each file will contain the values for the reference target from the beginning of
 ```python
 import pandas as pd
 
-df_italia_latest = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/ILI/2024-2025/latest/italia-latest.csv")
+df_italia_latest = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/ILI/2024-2025/latest/italia-latest-ILI.csv")
 ```
 
 ## Forecast Target: ILI+ (Flu A and B)
