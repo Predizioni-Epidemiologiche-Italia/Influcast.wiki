@@ -18,8 +18,8 @@ The forecast target `ILI` represents the weekly incidence of influenza-like illn
 
 Within the folder `sorveglianza/ILI/2024-2025`, the following files will be uploaded weekly:
 
-- `italia-YYYY_WW.csv`
-- `[region]-YYYY_WW.csv`
+- `italia-YYYY_WW-ILI.csv`
+- `[region]-YYYY_WW-ILI.csv`
 
 Where `YYYY` represents the year, `WW` the two-digit week (preceded by 0 for the first 9 weeks) of the latest RespiVirNet bulletin, and `[region]` can take one of the 21 possible values (`abruzzo`, `basilicata`, `calabria`, `campania`, `emilia_romagna`, `friuli_venezia_giulia`, `lazio`, `liguria`, `lombardia`, `marche`, `molise`, `pa_bolzano`, `pa_trento`, `piemonte`, `puglia`, `sardegna`, `sicilia`, `toscana`, `umbria`, `valle_d_aosta`, `veneto`).
 
