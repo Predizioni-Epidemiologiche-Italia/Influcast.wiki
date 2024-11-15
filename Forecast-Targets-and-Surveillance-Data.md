@@ -36,14 +36,14 @@ df_italia_latest = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epi
 ## Forecast Target: ILI+ (Flu A and B)
 The forecast target `ILI+_FLU` represents the weekly incidence of influenza-like illnesses per 1,000 patients related to influenza viruses (A and B). It is calculated separately for Influenza A and B according to the following formula:
 
-**$ILI+(FLU_A) = ILI \times \frac{positives_{Flu A}}{total \ positives}$**
+**$ILI_+(FLU_A) = ILI \times \frac{positives_{Flu A}}{total \ positives}$**
 
 Where: 
 - ILI: weekly incidence of influenza-like illnesses per 1,000 patients (see above)
 - $positives_{Flu A}$: the number of samples positive for Influenza A in a given week
 - $total \ positives$: the total number of samples positive for a respiratory virus in a given week
 
-With a similar calculation, $ILI+(FLU_B)$ can be obtained. The ILI incidence data is reported weekly by the Istituto Superiore di Sanità through the epidemiological bulletin, while information on positive samples is reported weekly through the virological bulletin of the integrated RespiVirNet surveillance.
+With a similar calculation, $ILI_+(FLU_B)$ can be obtained. The ILI incidence data is reported weekly by the Istituto Superiore di Sanità through the epidemiological bulletin, while information on positive samples is reported weekly through the virological bulletin of the integrated RespiVirNet surveillance.
 
 The files for this target’s surveillance data (both historical and for the current season) are located in the folder [`sorveglianza/ILI+_FLU/`](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/tree/main/sorveglianza/ILI+_FLU). The files are in CSV (comma-separated values) format and contain the following columns:
 
