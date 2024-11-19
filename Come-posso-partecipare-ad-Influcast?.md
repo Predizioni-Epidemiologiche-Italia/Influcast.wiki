@@ -3,15 +3,16 @@
 Ogni gruppo, persona o istituzione che desidera partecipare a Influcast e fornire previsioni settimanali sull'andamento della stagione influenzale deve:
 
 1. Fornire le seguenti informazioni per ciascun modello con cui intende partecipare:
-* __Sigla del team__: una breve stringa che identifichi il gruppo (massimo 16 caratteri; ammessi solo lettere, numeri, e _). Questa stringa verrà usata per gli upload settimanali e per organizzare il repository GitHub. Deve essere la stessa per ciascun modello del gruppo/persona/istituzione.
-* __Nome del team (in italiano)__: nome completo del team o dell'istituto (massimo 160 caratteri). Il nome esteso verrà mostrato sulla piattaforma.
-* __Nome del team (in inglese)__: nome completo del team o dell'istituto (massimo 160 caratteri). Il nome esteso verrà mostrato sulla piattaforma.
-* __Descrizione del team (in italiano)__: descrizione del team, dell'organizzazione di cui fa parte, persone, ecc. Questa descrizione verrà mostrata sulla piattaforma.
-* __Descrizione del team (in inglese)__: descrizione del team, dell'organizzazione di cui fa parte, persone, ecc. Questa descrizione verrà mostrata sulla piattaforma.
-* __Sigla del modello__: una breve stringa che identifichi il modello (massimo 16 caratteri; ammessi solo lettere, numeri, e _). Questa stringa verrà usata per gli upload settimanali e per organizzare il repository github.
-* __Nome del modello__: la denominazione estesa del modello. Questo nome verrà mostrato sulla piattaforma.
-* __Descrizione del modello (in italiano)__: una descrizione del modello che riassuma la metodologia utilizzata; può includere dei link a pagine Web.
-* __Descrizione del modello (in inglese)__: una descrizione del modello che riassuma la metodologia utilizzata; può includere dei link a pagine Web.
+    1. __Sigla del team__: una breve stringa che identifichi il gruppo (massimo 16 caratteri; ammessi solo lettere, numeri, e _). Questa stringa verrà usata per gli upload settimanali e per organizzare il repository GitHub. Deve essere la stessa per ciascun modello del gruppo/persona/istituzione.
+    2. __Nome del team (in italiano)__: nome completo del team o dell'istituto (massimo 160 caratteri). Il nome esteso verrà mostrato sulla piattaforma.
+    3. __Nome del team (in inglese)__: nome completo del team o dell'istituto (massimo 160 caratteri). Il nome esteso verrà mostrato sulla piattaforma.
+    4. __Descrizione del team (in italiano)__: descrizione del team, dell'organizzazione di cui fa parte, persone, ecc. Questa descrizione verrà mostrata sulla piattaforma.
+    5. __Descrizione del team (in inglese)__: descrizione del team, dell'organizzazione di cui fa parte, persone, ecc. Questa descrizione verrà mostrata sulla piattaforma.
+    6. __Sigla del modello__: una breve stringa che identifichi il modello (massimo 16 caratteri; ammessi solo lettere, numeri, e _). Questa stringa verrà usata per gli upload settimanali e per organizzare il repository github.
+    7. __Nome del modello (in italiano)__: la denominazione estesa del modello. Questo nome verrà mostrato sulla piattaforma.
+    8. __Nome del modello (in inglese)__: la denominazione estesa del modello. Questo nome verrà mostrato sulla piattaforma.
+    9. __Descrizione del modello (in italiano)__: una descrizione del modello che riassuma la metodologia utilizzata; può includere dei link a pagine Web.
+    10. __Descrizione del modello (in inglese)__: una descrizione del modello che riassuma la metodologia utilizzata; può includere dei link a pagine Web.
 
 
 
