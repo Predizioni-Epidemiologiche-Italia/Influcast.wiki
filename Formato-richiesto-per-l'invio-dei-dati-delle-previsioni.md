@@ -3,7 +3,7 @@
 
 Per ogni previsione settimanale e per ogni modello partecipante andrà inviato un file al repository (tramite un'operazione di _pull request_). Come anticipato in precedenza, i file delle previsioni avranno un percorso all'interno del repository della forma:
 
-`previsioni/Team_X-Modello_Y/2024_05.csv`
+`previsioni/Team_X-Modello_Y/2025_05.csv`
 
 I file delle previsioni dovranno essere dei file CSV (comma-separated values) con le seguenti colonne:
 
