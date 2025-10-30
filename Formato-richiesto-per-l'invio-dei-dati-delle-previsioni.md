@@ -57,16 +57,16 @@ __orizzonte__: un numero intero che indica la settimana obiettivo della previsio
 
 __valore__: un numero decimale che indica la previsione, ovvero il valore dell'incidenza settimanale stimato (casi settimanali per 1000 assistiti) al termine della settimana (la domenica) indicata nella colonna _orizzonte_, per il quantile e il luogo indicati nelle colonne _id_valore_ e _luogo_.
 
-__target__: una stringa che indica il target a cui la predizione fa riferimento. Può assumere i valori `ILI`, `ILI+_FLU_A`, e `ILI+_FLU_B`. Le previsioni per target diversi devono essere incluse nello stesso file. 
+__target__: una stringa che indica il target a cui la predizione fa riferimento. Può assumere i valori `ARI`, `ARI+_FLU_A`, e `ARI+_FLU_B`. Le previsioni per target diversi devono essere incluse nello stesso file. 
 
 
 ### Esempio
 La seguente cella mostra alcune righe da un esempio di file CSV conforme al formato richiesto:
 
     anno,settimana,luogo,tipo_valore,id_valore,orizzonte,valore,target
-    2023,45,IT,quantile,0.975,1,0.982,ILI
-    2023,45,IT,quantile,0.975,2,0.995,ILI
-    2023,45,IT,quantile,0.975,3,1.084,ILI
-    2023,45,IT,quantile,0.975,4,1.174,ILI
-    2023,45,IT,quantile,0.5,1,0.934,ILI+_FLU_A
-    2023,45,IT,quantile,0.5,2,0.956,ILI+_FLU_A
+    2025,45,IT,quantile,0.975,1,0.982,ARI
+    2025,45,IT,quantile,0.975,2,0.995,ARI
+    2025,45,IT,quantile,0.975,3,1.084,ARI
+    2025,45,IT,quantile,0.975,4,1.174,ARI
+    2025,45,IT,quantile,0.5,1,0.934,ARI+_FLU_A
+    2025,45,IT,quantile,0.5,2,0.956,ARI+_FLU_A
