@@ -37,40 +37,40 @@ df_italia_latest = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epi
 ## Target di previsione: ARI+ (Flu A e B)
 Il target di previsione `ARI+_FLU` rappresenta l'incidenza settimanale di infezioni respiratorie acute per 1000 assistiti riconducibili a virus influenzali (A e B). In particolare è calcolato separatamente per Influenza di tipo A e B secondo la seguente formula: 
 
-**$ILI_+(FLU_A) = ILI \times \frac{positives_{Flu A}}{total \ positives}$**
+**$ARI_+(FLU_A) = ARI \times \frac{positives_{Flu A}}{total \ positives}$**
 
 Dove: 
-- ILI: è l'incidenza settimanale di sindromi simil-influenzali per 1000 assistiti (vedi sopra)
+- ARI: è l'incidenza settimanale di infezioni respiratorie acute per 1000 assistiti (vedi sopra)
 - $positives_{Flu A}$: è il numero di campioni risultati positivi a virus influenzali di tipo A in una certa settimana
 - $total \ positives$: è il numero totale di campioni risultati positivi ad un virus respiratorio in una certa settimana
 
-Con un calcolo analogo è possibile ottenere $ILI_+(FLU_B)$. Il dato di incidenza ILI viene comunicato ogni settimana dall'Istituto Superiore di Sanità mediante il bollettino epidemiologico mentre l'informazione sui campioni positivi viene comunicata settimanalmente tramite il bollettino virologico della sorveglianza integrata RespiVirNet. 
+Con un calcolo analogo è possibile ottenere $ARI_+(FLU_B)$. Il dato di incidenza ARI viene comunicato ogni settimana dall'Istituto Superiore di Sanità mediante il bollettino epidemiologico mentre l'informazione sui campioni positivi viene comunicata settimanalmente tramite il bollettino virologico della sorveglianza integrata RespiVirNet. 
 
-I file relativi ai dati di sorveglianza per questo target (sia storici che per la stagione in corso) sono contenuti nella cartella [`sorveglianza/ILI+_FLU/`](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/tree/main/sorveglianza/ILI+_FLU).
+I file relativi ai dati di sorveglianza per questo target (sia storici che per la stagione in corso) sono contenuti nella cartella [`sorveglianza/ARI+_FLU/`](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/tree/main/sorveglianza/ARI+_FLU).
 I file sono in formato CSV (comma-separated values) e contengono le seguenti colonne:
 
 - `anno`: l'anno a cui si riferisce il dato di sorveglianza
 - `settimana`: la settimana a cui si riferisce il dato di sorveglianza
-- `incidenza`: un numero decimale che indica l'incidenza ILI+ rilevata per 1000 assistiti
-- `target`: il target di previsione a cui si riferiscono i dati di sorveglianza (in questo caso può sempre `ILI+_FLU_A` oppure `ILI+_FLU_B`)
+- `incidenza`: un numero decimale che indica l'incidenza ARI+ rilevata per 1000 assistiti
+- `target`: il target di previsione a cui si riferiscono i dati di sorveglianza (in questo caso può sempre `ARI+_FLU_A` oppure `ARI+_FLU_B`)
 
-All'interno della della cartella `sorveglianza/ILI+_FLU/2024-2025` verranno verranno caricati ogni settimana i seguenti file:
+All'interno della della cartella `sorveglianza/ARI+_FLU/2025-2026` verranno verranno caricati ogni settimana i seguenti file:
 
-- `italia-YYYY_WW-ILI+_FLU_A.csv`
-- `italia-YYYY_WW-ILI+_FLU_B.csv`
+- `italia-YYYY_WW-ARI+_FLU_A.csv`
+- `italia-YYYY_WW-ARI+_FLU_B.csv`
 
-Dove `YYYY` rappresenta l'anno, `WW` la settimana indicata con due cifre (ovvero anteponendo lo 0 per le prime 9 settimane) dell'ultimo bollettino RespiVirNet. Il file `italia-YYYY_WW-ILI+_FLU_A.csv` è relativo ai dati di sorveglianza per il target `ILI+_FLU_A`, mentre `italia-YYYY_WW-ILI+_FLU_B.csv` per il target `ILI+_FLU_B`. Notiamo come questi target di previsione sono disponibili solo a livello nazionale. 
+Dove `YYYY` rappresenta l'anno, `WW` la settimana indicata con due cifre (ovvero anteponendo lo 0 per le prime 9 settimane) dell'ultimo bollettino RespiVirNet. Il file `italia-YYYY_WW-ARI+_FLU_A.csv` è relativo ai dati di sorveglianza per il target `ARI+_FLU_A`, mentre `italia-YYYY_WW-ARI+_FLU_B.csv` per il target `ARI+_FLU_B`. Notiamo come questi target di previsione sono disponibili solo a livello nazionale. 
 
 Ciascun file conterrà i valori per il target di riferimento dall'inizio della stagione influenzale fino alla settimana corrispondente (settimana precedente a quella corrente). Se i dati per una specifica data sono assenti, la corrispondente riga sarà mancante nel dataset.
 
-**Nota**: per facilitare l'accesso ai dati più recenti, è possibile trovare i file più aggiornati all'interno della cartella denominata `latest` all'interno della directory corrispondente alla stagione in corso (i.e., `sorveglianza/ILI+_FLU/2024-2025/latest`). Ad esempio, per recuperare il dato più recente per l'Italia utilizzando Python, è sufficiente eseguire le seguenti righe di codice:
+**Nota**: per facilitare l'accesso ai dati più recenti, è possibile trovare i file più aggiornati all'interno della cartella denominata `latest` all'interno della directory corrispondente alla stagione in corso (i.e., `sorveglianza/ARI+_FLU/2025-2026/latest`). Ad esempio, per recuperare il dato più recente per l'Italia utilizzando Python, è sufficiente eseguire le seguenti righe di codice:
 
 ```python
 import pandas as pd
 
-# ILI+ Flu A
-df_italia_latest_FLU_A = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/ILI+_FLU/2024-2025/latest/italia-latest-ILI+_FLU_A.csv")
+# ARI+ Flu A
+df_italia_latest_FLU_A = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/ARI+_FLU/2025-2026/latest/italia-latest-ARI+_FLU_A.csv")
 
-# ILI+ Flu B
-df_italia_latest_FLU_B = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/ILI+_FLU/2024-2025/latest/italia-latest-ILI+_FLU_B.csv")
+# ARI+ Flu B
+df_italia_latest_FLU_B = pd.read_csv("https://raw.githubusercontent.com/Predizioni-Epidemiologiche-Italia/Influcast/main/sorveglianza/ARI+_FLU/2025-2026/latest/italia-latest-ARI+_FLU_B.csv")
 ```
