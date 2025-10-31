@@ -25,7 +25,6 @@
 * [Repository Structure](Repository-Structure)
 * [Forecast Targets and Surveillance Data](Forecast-Targets-and-Surveillance-Data)
 * [Submission Format](Submission-Format)
-* [How to Submit to Influcast](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/How-to-Submit-to-Influcast)
 * How to Submit to Influcast
    * [Submitting using GitHub Website](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Submitting-using-GitHub-Website)
    * [Submitting using GitHub Command line](https://github.com/Predizioni-Epidemiologiche-Italia/Influcast/wiki/Submitting-using-GitHub-Command-line)
